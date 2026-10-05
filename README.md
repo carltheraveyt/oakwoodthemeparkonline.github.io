@@ -4,6 +4,12 @@ A responsive bilingual community website for the Roblox group **Oakwood Theme Pa
 
 Use the **Cymraeg** language switch to open the Welsh version of the current page. The **English** switch returns to its English version. Both preserve the current page and fragment anchor, including links to the gallery, FAQs or saved visit plan.
 
+## Design reference
+
+The website recreates the layout and style of the official Oakwood website [archived on 21 August 2018](https://web.archive.org/web/20180821183729/https://www.oakwoodthemepark.co.uk/): the Nilland typography, purple navigation and star title bars, large image carousel, blue coaster background and six-tile homepage. Interior pages use the same white content panel and left image sidebar. The supplied logo, Roblox screenshots, nine official rides, 24/7 opening, group-member operation, team roster and Welsh translation remain part of the recreation. Historical ticket, event and contact destinations are adapted to the online park’s working pages and Roblox links.
+
+`assets/2018-background.jpg`, `assets/2018-stars.png` and the Nilland WOFF2 fonts were retrieved from the archived theme. Exact source URLs are recorded in `assets/2018-design-sources.txt`. Shared layout and the accessible carousel are in `app.js`; homepage slides and tiles are in the English and Welsh `index.html` files. The slideshow pauses for keyboard focus, pointer hover or reduced-motion preference; visitors can also pause it and select a slide.
+
 ## Run locally
 
 Install Node.js 18 or newer. No dependencies need to be installed.
@@ -109,7 +115,7 @@ Artwork sources:
 
 The official screenshots come from the game's Roblox listing linked above. Preserve the distinction between the conceptual illustration and actual gameplay images when updating the site.
 
-The self-hosted Barlow Condensed and DM Sans fonts use the SIL Open Font License. Their license texts are included in `assets/barlow-OFL.txt` and `assets/dm-sans-OFL.txt`.
+The earlier Barlow Condensed and DM Sans fonts remain in the asset archive with their SIL Open Font License texts. The current design uses the archived Nilland fonts; their source details are in `assets/2018-design-sources.txt`.
 
 - `assets/speed-concept.png` and `.webp`: earlier steel coaster concept artwork, retained in the project archive. The Speed card now uses the supplied placeholder photograph. The old prompt is saved in `assets/speed-concept-prompt.txt`.
 - `assets/park-hero.webp`: compressed hero artwork used by the site; its PNG original is retained.

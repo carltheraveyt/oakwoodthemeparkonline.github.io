@@ -1,0 +1,32 @@
+Design reference: Oakwood Theme Park's archived official website.
+Requested homepage capture:
+https://web.archive.org/web/20180821183729/https://www.oakwoodthemepark.co.uk/
+
+The following assets were downloaded from the site's archived theme files
+and copied unchanged. Wayback resolves each to the nearest available capture.
+
+2018-background.jpg
+Original: https://www.oakwoodthemepark.co.uk/wp-content/themes/oakwood/img/Background.jpg
+Archive: https://web.archive.org/web/20180725130821id_/https://www.oakwoodthemepark.co.uk/wp-content/themes/oakwood/img/Background.jpg
+
+2018-stars.png
+Original: https://www.oakwoodthemepark.co.uk/wp-content/themes/oakwood/img/stars.png
+Archive: https://web.archive.org/web/20180725130834id_/https://www.oakwoodthemepark.co.uk/wp-content/themes/oakwood/img/stars.png
+
+nilland-regular.woff2 (Nilland Regular, valid WOFF2)
+Original: https://www.oakwoodthemepark.co.uk/wp-content/themes/oakwood/fonts/nilland-webfont.woff2
+Archive: https://web.archive.org/web/20180725130833id_/https://www.oakwoodthemepark.co.uk/wp-content/themes/oakwood/fonts/nilland-webfont.woff2
+
+nilland-bold.woff2 (Nilland Bold, valid WOFF2)
+Original: https://www.oakwoodthemepark.co.uk/wp-content/themes/oakwood/fonts/nilland-bold-webfont.woff2
+Archive: https://web.archive.org/web/20180725130839id_/https://www.oakwoodthemepark.co.uk/wp-content/themes/oakwood/fonts/nilland-bold-webfont.woff2
+
+nilland-black.woff2 (Nilland Black, valid WOFF2)
+Original: https://www.oakwoodthemepark.co.uk/wp-content/themes/oakwood/fonts/nilland-black-webfont.woff2
+Archive: https://web.archive.org/web/20180725130834id_/https://www.oakwoodthemepark.co.uk/wp-content/themes/oakwood/fonts/nilland-black-webfont.woff2
+
+Downloaded on 5 October 2026. Original filenames were renamed locally only;
+their file bytes and formats are unchanged. No explicit licensing statement
+for these files was retrieved from the archived website. This document
+records provenance and does not assert a licence or transfer of ownership.
+The supplied Oakwood Theme Park Online logo remains the project logo.

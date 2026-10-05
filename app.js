@@ -47,40 +47,33 @@ const initialSaved=storage.get('oakwood-rides',[]);
 let saved=new Set(Array.isArray(initialSaved)?initialSaved.filter(id=>rides.some(r=>r.id===id)):[]);
 let activeFilter='all';let galleryIndex=0;let lastDialogTrigger=null;let toastTimer;
 const page=document.body.dataset.page;
-const nav=[['home','index.html','Home'],['rides','rides.html','Rides & attractions'],['visit','plan-your-visit.html','Plan your visit'],['community','community.html','Our community'],['team','meet-the-team.html','Meet the team'],['news','news.html','Park journal']];
-document.getElementById('site-header').innerHTML=`<div class="topbar"><div class="container"><span><i class="dot" aria-hidden="true"></i> Your next adventure starts on Roblox</span><a href="${GROUP_URL}" target="_blank" rel="noopener noreferrer">Visit our Roblox community ↗</a></div></div><div class="container nav-row"><a class="brand" href="index.html" aria-label="Oakwood Theme Park Online home"><img src="${asset('assets/logo.png')}" alt="Oakwood Theme Park Online" width="512" height="512"></a><nav class="main-nav" id="main-nav" aria-label="Main navigation">${nav.map(([id,href,label])=>`<a href="${href}" ${page===id?'aria-current="page"':''}>${label}</a>`).join('')}</nav><div class="nav-actions"><a class="button small" href="${GAME_URL}" target="_blank" rel="noopener noreferrer">${robloxIcon} Play now</a><button class="menu-toggle" aria-label="Open navigation" aria-controls="main-nav" aria-expanded="false"><span></span><span></span><span></span></button></div></div>`;
-document.getElementById('site-footer').innerHTML=`<div class="container"><div class="footer-top"><div class="footer-brand"><a class="brand" href="index.html" aria-label="Oakwood home"><img src="${asset('assets/logo.png')}" alt="Oakwood Theme Park Online" width="512" height="512" loading="lazy"></a><p>A little escape. A big adventure.<br>Your Oakwood experience, online.</p></div><div class="footer-column"><strong>Explore the park</strong><a href="rides.html">Rides & attractions</a><a href="plan-your-visit.html">Plan your visit</a><a href="community.html#gallery">Park gallery</a></div><div class="footer-column"><strong>Stay connected</strong><a href="${GAME_URL}" target="_blank" rel="noopener noreferrer">Play on Roblox ↗</a><a href="${GROUP_URL}" target="_blank" rel="noopener noreferrer">Roblox community ↗</a><a href="meet-the-team.html">Meet the team</a><a href="news.html">Park journal</a></div><div class="footer-column"><strong>Good to know</strong><a href="plan-your-visit.html#faqs">Frequently asked questions</a><a href="community.html#community-guide">Community guide</a><button data-privacy>Privacy & saved data</button></div></div><p class="footer-watermark">Oakwood Theme Park Online is a Roblox recreation and is not affiliated with or associated with Aspro Parks or the former Oakwood Themepark.</p><div class="footer-bottom"><p>© ${new Date().getFullYear()} Oakwood Theme Park Online community website.</p><p>Not affiliated with Roblox Corporation.</p></div></div>`;
-const currentFile=nav.find(([id])=>id===page)?.[1]||'index.html';
+const nav=[['home','index.html','Home'],['opening','plan-your-visit.html#opening-times','Opening Times'],['rides','rides.html','Attractions'],['visit','plan-your-visit.html','Plan your visit'],['community','community.html','About Us'],['team','meet-the-team.html','Meet the team'],['news','news.html','Blog']];
+document.getElementById('site-header').innerHTML=`<div class="topbar"><div class="container"><span><i class="dot" aria-hidden="true"></i><span class="topbar-slogan">Open 24/7 · Group members can operate rides</span><span class="topbar-welcome">Open 24/7</span></span><a class="topbar-community" href="${GROUP_URL}" target="_blank" rel="noopener noreferrer">Visit our Roblox community ↗</a></div></div><div class="container nav-row"><a class="brand" href="index.html" aria-label="Oakwood Theme Park Online home"><img src="${asset('assets/logo.png')}" alt="Oakwood Theme Park Online" width="512" height="512"></a><div class="nav-actions"><a class="button small" href="${GAME_URL}" target="_blank" rel="noopener noreferrer">${robloxIcon} Play now</a><button class="menu-toggle" aria-label="Open navigation" aria-controls="main-nav" aria-expanded="false"><span></span><span></span><span></span></button></div></div><nav class="main-nav container" id="main-nav" aria-label="Main navigation">${nav.map(([id,href,label])=>`<a href="${href}" ${page===id?'aria-current="page"':''}>${label}</a>`).join('')}</nav>`;
+document.getElementById('site-footer').innerHTML=`<div class="container"><div class="footer-top"><div class="footer-brand"><a class="brand" href="index.html" aria-label="Oakwood home"><img src="${asset('assets/logo.png')}" alt="Oakwood Theme Park Online" width="512" height="512" loading="lazy"></a><p>Oakwood Theme Park Online<br>Open 24/7 · On Roblox</p></div><div class="footer-column"><strong>Useful links</strong><a href="plan-your-visit.html#faqs">Frequently asked questions</a><a href="rides.html">Rides & attractions</a><a href="plan-your-visit.html">Plan your visit</a><a href="meet-the-team.html">Meet the team</a><a href="community.html#gallery">Park gallery</a><a href="news.html">Park journal</a><button data-privacy>Privacy & saved data</button></div><div class="footer-connect"><a class="button outline" href="${GROUP_URL}" target="_blank" rel="noopener noreferrer">${robloxIcon} Roblox community ↗</a><a class="button outline" href="${GAME_URL}" target="_blank" rel="noopener noreferrer">Play on Roblox ↗</a><p>Anyone who joins our Roblox group can operate the rides.</p></div></div><p class="footer-watermark">Oakwood Theme Park Online is a Roblox recreation and is not affiliated with or associated with Aspro Parks or the former Oakwood Themepark.</p><div class="footer-bottom"><p>© ${new Date().getFullYear()} Oakwood Theme Park Online community website.</p><p>Not affiliated with Roblox Corporation.</p></div></div>`;
+const currentFile=(nav.find(([id])=>id===page)?.[1]||'index.html').split('#')[0];
 function languageLink(className){
  const link=document.createElement('a');
  link.className='language-switch '+className;
  link.href=locale.language==='cy'?'../'+currentFile:'cy/'+currentFile;
  link.hash=window.location.hash;
- link.lang=locale.language==='cy'?'en-GB':'cy';
- link.hreflang=link.lang;
+ link.lang=locale.language==='cy'?'en-GB':'cy';link.hreflang=link.lang;
  link.setAttribute('aria-label',tr(locale.language==='cy'?'Switch to English':'Switch to Welsh'));
- const flag=document.createElement('img');
- flag.src=asset('assets/wales.svg');flag.alt='';flag.width=24;flag.height=15;
+ const flag=document.createElement('img');flag.src=asset('assets/wales.svg');flag.alt='';flag.width=24;flag.height=15;
  const label=document.createElement('span');label.textContent=locale.language==='cy'?'English':'Cymraeg';
- link.append(flag,label);
- return link;
+ link.append(flag,label);return link;
 }
-const topbar=document.querySelector('.topbar .container');
-topbar.firstElementChild.innerHTML='<i class="dot" aria-hidden="true"></i><span class="topbar-slogan">'+tr('Open 24/7 · Group members can operate rides')+'</span><span class="topbar-welcome">'+tr('Open 24/7')+'</span>';
-topbar.querySelector('a').classList.add('topbar-community');
-topbar.append(languageLink('topbar-language'));
+document.querySelector('.topbar .container').append(languageLink('topbar-language'));
 document.querySelector('.nav-actions').prepend(languageLink('header-language'));
-// Keep section anchors when the visitor switches languages after navigating within a page.
 window.addEventListener('hashchange',()=>document.querySelectorAll('.language-switch').forEach(link=>link.hash=window.location.hash));
-locale.translate(document.getElementById('site-header'));
-locale.translate(document.getElementById('site-footer'));
+locale.translate(document.getElementById('site-header'));locale.translate(document.getElementById('site-footer'));
+
 document.querySelectorAll('[data-game-link]').forEach(a=>{a.href=GAME_URL;a.target='_blank';a.rel='noopener noreferrer';});
 document.querySelectorAll('[data-group-link]').forEach(a=>{a.href=GROUP_URL;a.target='_blank';a.rel='noopener noreferrer';});
 document.querySelectorAll('[data-arrow]').forEach(el=>el.innerHTML=arrow);
 const menu=document.querySelector('.menu-toggle');
 menu.addEventListener('click',()=>{const open=menu.getAttribute('aria-expanded')!=='true';menu.setAttribute('aria-expanded',String(open));menu.setAttribute('aria-label',open?'Close navigation':'Open navigation');document.querySelector('.main-nav').classList.toggle('open',open);});
 document.addEventListener('keydown',e=>{if(e.key==='Escape'&&menu.getAttribute('aria-expanded')==='true'){menu.click();menu.focus();}});
-window.matchMedia('(min-width:1281px)').addEventListener('change',e=>{if(e.matches){menu.setAttribute('aria-expanded','false');menu.setAttribute('aria-label',tr('Open navigation'));document.querySelector('.main-nav').classList.remove('open');}});
+window.matchMedia('(min-width:961px)').addEventListener('change',e=>{if(e.matches){menu.setAttribute('aria-expanded','false');menu.setAttribute('aria-label',tr('Open navigation'));document.querySelector('.main-nav').classList.remove('open');}});
 function toast(message){const el=document.getElementById('toast');el.textContent=tr(message);el.classList.add('visible');clearTimeout(toastTimer);toastTimer=setTimeout(()=>el.classList.remove('visible'),3500);}
 function rideMedia(ride,modal=false){if(ride.image)return `<img ${modal?'class="dialog-image"':''} src="${ride.image}" alt="${ride.reference?'Temporary reference photo of Speed No Limits at the former Oakwood Themepark':ride.art?'Concept illustration of an online theme park coaster':ride.name+' in a Roblox park screenshot'}" ${modal?'':'loading="lazy"'} width="768" height="432">`;return `<div class="ride-graphic ${modal?'dialog-graphic':''}" style="--graphic-color:${ride.color};--graphic-accent:${ride.accent}" aria-hidden="true"><span class="graphic-kicker">Oakwood · Online</span><span class="graphic-name">${ride.name}</span><span class="graphic-caption">Discover it in-game <span>↗</span></span></div>`;}
 function rideCard(ride){return `<article class="ride-card"><button class="save-ride" data-save="${ride.id}" aria-pressed="${saved.has(ride.id)}" aria-label="${saved.has(ride.id)?'Remove':'Save'} ${ride.name}${saved.has(ride.id)?' from':' to'} your visit plan">${saved.has(ride.id)?'♥':'♡'}</button><div class="ride-visual ${ride.id}">${rideMedia(ride)}<span class="ride-tag">${ride.tag}</span>${ride.reference?'<span class="art-note">Temporary reference photo</span>':ride.art?'<span class="art-note">Park concept illustration</span>':!ride.image?'<span class="art-note">Ride graphic</span>':''}</div><div class="ride-body"><h3>${ride.name}</h3><p>${ride.description}</p><div class="ride-bottom"><span class="text-muted" style="font-size:.7rem">${ride.label}</span><button data-ride="${ride.id}">Explore ride <span aria-hidden="true">↗</span></button></div></div></article>`;}
@@ -114,4 +107,26 @@ document.addEventListener('click',async e=>{const target=e.target.closest('butto
  if(target.hasAttribute('data-clear-data')){const ridesCleared=storage.remove('oakwood-rides');const checklistCleared=storage.remove('oakwood-checklist');saved.clear();document.querySelectorAll('[data-check]').forEach(i=>i.checked=false);renderRides();renderPlan();updateChecklist();dialog.close();toast(ridesCleared&&checklistCleared?'Your saved rides and checklist have been cleared.':'Reset for this session. Browser storage could not be cleared; please clear it in your browser settings.');return;}
  if(target.hasAttribute('data-copy-plan')){const text=tr('My Oakwood Theme Park Online adventure')+'\n'+rides.filter(r=>saved.has(r.id)).map((r,i)=>`${i+1}. ${r.name}`).join('\n')+'\n\n'+tr('Play:')+' '+GAME_URL;try{await navigator.clipboard.writeText(text);toast('Your ride list has been copied.');}catch{openDialog(`<div class="dialog-body"><h2 id="dialog-title">Your adventure list</h2><p>Select and copy this list to share it.</p><textarea readonly aria-label="Your visit plan" style="width:100%;min-height:180px;padding:15px;font:inherit;border:1px solid #ddd;border-radius:5px">${text}</textarea></div>`,target);dialog.querySelector('textarea').select();}return;}
 });
-renderRides();renderGallery();renderPlan();updateChecklist();locale.translate(document.body);
+function initializeCarousel(){
+ const carousel=document.querySelector('.archive-carousel');if(!carousel)return;
+ const slides=[...carousel.querySelectorAll('[data-slide]')];
+ const dots=[...carousel.querySelectorAll('[data-slide-to]')];
+ const pause=carousel.querySelector('[data-carousel-pause]');
+ const reduced=window.matchMedia('(prefers-reduced-motion:reduce)');
+ let index=0;let paused=reduced.matches;let hovering=false;let focused=false;let interval;
+ const status=document.createElement('span');status.className='sr-only';status.setAttribute('aria-live','polite');status.setAttribute('aria-atomic','true');carousel.append(status);
+ function updatePause(){pause.setAttribute('aria-label',tr(paused?'Play slideshow':'Pause slideshow'));pause.textContent=tr(paused?'Play':'Pause');}
+ function schedule(){clearInterval(interval);if(!paused&&!hovering&&!focused&&!document.hidden)interval=setInterval(()=>show(index+1,false),6500);}
+ function show(next,announce=true){index=(next+slides.length)%slides.length;slides.forEach((slide,i)=>slide.hidden=i!==index);dots.forEach((dot,i)=>dot.setAttribute('aria-pressed',String(i===index)));if(announce)status.textContent=tr('Slide {number} of {total}',{number:index+1,total:slides.length});}
+ carousel.querySelector('[data-carousel-prev]').addEventListener('click',()=>{show(index-1);schedule();});
+ carousel.querySelector('[data-carousel-next]').addEventListener('click',()=>{show(index+1);schedule();});
+ dots.forEach(dot=>dot.addEventListener('click',()=>{show(Number(dot.dataset.slideTo));schedule();}));
+ pause.addEventListener('click',()=>{paused=!paused;updatePause();schedule();});
+ carousel.addEventListener('mouseenter',()=>{hovering=true;schedule();});carousel.addEventListener('mouseleave',()=>{hovering=false;schedule();});
+ carousel.addEventListener('focusin',()=>{focused=true;schedule();});carousel.addEventListener('focusout',event=>{if(!carousel.contains(event.relatedTarget)){focused=false;schedule();}});
+ carousel.addEventListener('keydown',event=>{if(event.target.closest('.archive-controls')&&(event.key==='ArrowLeft'||event.key==='ArrowRight')){event.preventDefault();show(index+(event.key==='ArrowRight'?1:-1));schedule();}});
+ document.addEventListener('visibilitychange',schedule);
+ reduced.addEventListener('change',event=>{if(event.matches){paused=true;updatePause();schedule();}});
+ updatePause();show(0,false);schedule();
+}
+renderRides();renderGallery();renderPlan();updateChecklist();initializeCarousel();locale.translate(document.body);
