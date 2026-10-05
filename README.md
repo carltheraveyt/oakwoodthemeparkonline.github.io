@@ -109,6 +109,7 @@ Artwork sources:
 - `assets/game-3.png`: official Roblox game screenshot showing Dizzy Disk.
 - `assets/game-4.png`: official Roblox game screenshot showing Waterfall.
 - `assets/drenched-drop.png`, `assets/drenched-boat.png`, `assets/scorches-flying-school.png`, `assets/dizzy-disk.png`: additional user-supplied Roblox park screenshots, preserved unchanged.
+- `assets/bounce.png`: the exact user-supplied Roblox Bounce screenshot, preserved unchanged and used on its ride card and ride details in both languages.
 - `assets/megaphobia.png`: the exact user-supplied Roblox wooden coaster screenshot, preserved unchanged and used on the Megaphobia ride card, ride details and journal story.
 - `assets/speed-placeholder.png`: the exact supplied real-world Speed No Limits photograph, used as a labelled temporary reference.
 - `assets/team/`: current original full Roblox avatar thumbnails; member and source details are in `assets/team.json`.
