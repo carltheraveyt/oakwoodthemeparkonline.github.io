@@ -57,7 +57,7 @@ node scripts/locales.mjs
 
 The build also regenerates `i18n.js`. Edit the JSON sources instead of the generated script.
 
-The official ride roster was supplied for this website. Use these exact displayed names: Treetops; Speed No Limits; Drenched; Scorch’s Flying School; Waterfall; Dizzy Disk; Megaphobia; Bounce; Vertigo. The catalogue contains nine attractions. The gallery contains four official Roblox listing images plus four additional user-supplied park screenshots. Speed No Limits uses the exact supplied real-world photograph as a labelled temporary reference. Other ride cards use park screenshots, labelled concept artwork or branded graphics.
+The official ride roster was supplied for this website. Use these exact displayed names: Treetops; Speed No Limits; Drenched; Scorch’s Flying School; Waterfall; Dizzy Disk; Megaphobia; Bounce; Vertigo. The catalogue contains nine attractions. The gallery contains four official Roblox listing images plus four additional user-supplied park screenshots. Speed No Limits uses the exact supplied real-world photograph as a labelled temporary reference. Other ride cards use park screenshots or branded graphics. Megaphobia uses the user-supplied Roblox screenshot.
 
 The park is open **24/7**, and anyone who joins its Roblox group can operate rides. Both language versions state these details and include the requested recreation/non-affiliation footer notice.
 
@@ -103,22 +103,23 @@ This is a website for the Roblox park community. Inspiration comes from the clea
 Artwork sources:
 
 - `assets/logo.png`: the original user-supplied logo, saved byte for byte without changes.
-- `assets/park-hero.png`: conceptual park illustration generated with the built-in image generation tool, labelled as an illustration on the website. Its generation prompt is saved in `assets/park-hero-prompt.txt`.
+- `assets/park-hero.png`: earlier conceptual park illustration, retained in the project archive and no longer displayed on the website. Its generation prompt is saved in `assets/park-hero-prompt.txt`.
 - `assets/game-1.png`: official Roblox game screenshot showing the entrance.
 - `assets/game-2.png`: official Roblox game screenshot showing Treetops.
 - `assets/game-3.png`: official Roblox game screenshot showing Dizzy Disk.
 - `assets/game-4.png`: official Roblox game screenshot showing Waterfall.
 - `assets/drenched-drop.png`, `assets/drenched-boat.png`, `assets/scorches-flying-school.png`, `assets/dizzy-disk.png`: additional user-supplied Roblox park screenshots, preserved unchanged.
+- `assets/megaphobia.png`: the exact user-supplied Roblox wooden coaster screenshot, preserved unchanged and used on the Megaphobia ride card, ride details and journal story.
 - `assets/speed-placeholder.png`: the exact supplied real-world Speed No Limits photograph, used as a labelled temporary reference.
 - `assets/team/`: current original full Roblox avatar thumbnails; member and source details are in `assets/team.json`.
 - `assets/wales.svg`: the unmodified Welsh flag from Wikimedia Commons, provided under CC0/public domain. Its source, attribution and licence details are recorded in `assets/wales-LICENSE.txt`.
 
-The official screenshots come from the game's Roblox listing linked above. Preserve the distinction between the conceptual illustration and actual gameplay images when updating the site.
+The official screenshots come from the game's Roblox listing linked above. The additional ride screenshots were supplied by the user. Megaphobia’s former conceptual artwork is retained only in the project archive.
 
 The earlier Barlow Condensed and DM Sans fonts remain in the asset archive with their SIL Open Font License texts. The current design uses the archived Nilland fonts; their source details are in `assets/2018-design-sources.txt`.
 
 - `assets/speed-concept.png` and `.webp`: earlier steel coaster concept artwork, retained in the project archive. The Speed card now uses the supplied placeholder photograph. The old prompt is saved in `assets/speed-concept-prompt.txt`.
-- `assets/park-hero.webp`: compressed hero artwork used by the site; its PNG original is retained.
+- `assets/park-hero.webp`: compressed version of the former conceptual artwork, retained in the project archive with its PNG original.
 
 Roblox content was verified on 5 October 2026 through the [group API](https://groups.roblox.com/v1/groups/17078700), [experience API](https://games.roblox.com/v1/games?universeIds=8365017423) and [official thumbnail API](https://thumbnails.roblox.com/v1/games/multiget/thumbnails?universeIds=8365017423&countPerUniverse=10&defaults=true&size=768x432&format=Png&isCircular=false). The 24/7 opening and group-member ride operation information was supplied by the user. Team membership and avatars come from official public Roblox APIs. The website does not claim live individual ride statuses, event dates or ticket prices.
 
