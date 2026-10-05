@@ -99,7 +99,7 @@
   "A little escape. A big adventure.<br>Your Oakwood experience, online.": "Seibiant bach. Antur fawr.<br>Eich profiad Oakwood, ar-lein.",
   "Your adventure starts here. <a href=\"rides.html\">Explore the rides</a> and tap a heart to build your visit list.": "Mae eich antur yn dechrau yma. <a href=\"rides.html\">Darganfod y reidiau</a> a phwyswch galon i lunio eich rhestr ymweliad.",
   "Meet the team": "Y tîm",
-  "Open 24/7 · Group members can operate rides": "Ar agor 24/7 · Gall aelodau’r grŵp weithredu reidiau",
+  "Open 24/7 · Group members can operate available rides": "Ar agor 24/7 · Gall aelodau’r grŵp weithredu reidiau sydd ar agor",
   "Open 24/7": "Ar agor 24/7",
   "Temporary reference photo": "Llun cyfeirio dros dro",
   "Temporary reference photo of Speed: No Limits at the former Oakwood Themepark": "Llun cyfeirio dros dro o Speed: No Limits yn yr hen Oakwood Themepark",
@@ -111,12 +111,14 @@
   "Blog": "Dyddiadur",
   "Open 24/7 · On Roblox": "Ar agor 24/7 · Ar Roblox",
   "Useful links": "Dolenni defnyddiol",
-  "Anyone who joins our Roblox group can operate the rides.": "Gall unrhyw un sy’n ymuno â’n grŵp Roblox weithredu’r reidiau.",
+  "Anyone who joins our Roblox group can operate available rides.": "Gall unrhyw un sy’n ymuno â’n grŵp Roblox weithredu’r reidiau sydd ar agor.",
   "Previous slide": "Sleid flaenorol",
   "Next slide": "Sleid nesaf",
   "Pause slideshow": "Seibio’r sioe sleidiau",
   "Play slideshow": "Chwarae’r sioe sleidiau",
   "Pause": "Seibio",
   "Play": "Chwarae",
-  "Slide {number} of {total}": "Sleid {number} o {total}"
+  "Slide {number} of {total}": "Sleid {number} o {total}",
+  "Coming Soon": "Ar ddod yn fuan",
+  "This ride is coming soon and is not open yet.": "Mae’r reid hon yn dod yn fuan ac nid yw ar agor eto."
 }

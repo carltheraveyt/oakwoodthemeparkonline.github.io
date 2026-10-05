@@ -57,9 +57,9 @@ node scripts/locales.mjs
 
 The build also regenerates `i18n.js`. Edit the JSON sources instead of the generated script.
 
-The official ride roster was supplied for this website. Use these exact displayed names: Treetops; Speed: No Limits; Drenched; Scorch’s Flying School; Waterfall; Dizzy Disk; Megaphobia; Bounce; Vertigo. The catalogue contains nine attractions. The gallery contains four official Roblox listing images plus four additional user-supplied park screenshots. Speed: No Limits uses the user-supplied Roblox screenshot. Other ride cards use park screenshots or branded graphics. Megaphobia uses the user-supplied Roblox screenshot.
+The official ride roster was supplied for this website. Use these exact displayed names: Treetops; Speed: No Limits; Drenched; Scorch’s Flying School; Waterfall; Dizzy Disk; Megaphobia; Bounce; Vertigo. The catalogue contains nine attractions. Speed: No Limits, Drenched and Megaphobia are marked Coming Soon (Ar ddod yn fuan in Welsh), as supplied by the user. Their statuses appear in ride cards, details, saved plans and relevant homepage/journal previews. The park remains open 24/7. The gallery contains four official Roblox listing images plus four additional user-supplied park screenshots. Speed: No Limits uses the user-supplied Roblox screenshot. Other ride cards use park screenshots or branded graphics. Megaphobia uses the user-supplied Roblox screenshot.
 
-The park is open **24/7**, and anyone who joins its Roblox group can operate rides. Both language versions state these details and include the requested recreation/non-affiliation footer notice.
+The park is open **24/7**, and anyone who joins its Roblox group can operate available rides. Both language versions state these details and include the requested recreation/non-affiliation footer notice.
 
 Saved favourites and the visit checklist use the visitor's browser storage and are shared between the English and Welsh versions on the same website. Switching languages keeps the same saved rides and checklist. There is no backend, and the website does not collect newsletter signups.
 

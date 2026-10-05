@@ -16,8 +16,8 @@
       "name": "Speed: No Limits",
       "label": "Roller coaster Eurofighter",
       "tag": "Y tu hwnt i’r fertigol",
-      "description": "Dewch i gwrdd ag Eurofighter Gerstlauer y parc, sydd wedi’i ysbrydoli gan y disgyniad eiconig o 97°.",
-      "detail": "Wedi’i ysbrydoli gan Eurofighter Gerstlauer Oakwood, Speed: No Limits yw reid gyffrous y parc sy’n mynd y tu hwnt i’r fertigol. Mae disgrifiad swyddogol y profiad Roblox yn tynnu sylw at ei ddisgyniad 97° eiconig. Ymunwch â’r grŵp i weithredu reidiau a darganfod yr ail-gread yn y gêm.",
+      "description": "Cewch gipolwg ar Eurofighter Gerstlauer y parc, sydd wedi’i ysbrydoli gan y disgyniad eiconig o 97°.",
+      "detail": "Wedi’i ysbrydoli gan Eurofighter Gerstlauer Oakwood, Speed: No Limits yw reid gyffrous y parc sy’n mynd y tu hwnt i’r fertigol. Mae disgrifiad swyddogol y profiad Roblox yn tynnu sylw at ei ddisgyniad 97° eiconig. Cewch gipolwg ar ei gynllun yn y sgrinlun o’r parc.",
       "tags": [
         "Reid gyffrous",
         "Eurofighter",
@@ -28,11 +28,11 @@
       "name": "Drenched",
       "label": "Reid ddŵr",
       "tag": "Gwnewch sblash",
-      "description": "Darganfyddwch ddisgyniad uchel Drenched a’r sblash ym mharc Roblox.",
-      "detail": "Mae Drenched yn un o atyniadau swyddogol Oakwood Theme Park Online. Mae’r sgrinluniau hyn o’r parc yn dangos ei ddisgyniad uchel a’i gwch coch. Cadwch y reid yn eich cynllun ymweliad, archwiliwch y profiad Roblox ac ymunwch â’r grŵp i weithredu reidiau.",
+      "description": "Cewch gipolwg ar ddisgyniad uchel Drenched a’r sblash, sy’n dod yn fuan i barc Roblox.",
+      "detail": "Mae Drenched yn un o atyniadau swyddogol Oakwood Theme Park Online. Mae’r sgrinluniau hyn o’r parc yn dangos ei ddisgyniad uchel a’i gwch coch. Cadwch y reid yn eich ffefrynnau ar gyfer ymweliad yn y dyfodol.",
       "tags": [
         "Reid ddŵr",
-        "Archwilio yn y gêm"
+        "Sgrinlun o’r parc"
       ]
     },
     "scorches-flying-school": {
@@ -40,7 +40,7 @@
       "label": "Atyniad hedfan",
       "tag": "Dewch am dro",
       "description": "Dewch am dro ar Scorch’s Flying School ym mharc Roblox.",
-      "detail": "Darganfyddwch Scorch’s Flying School, un o atyniadau swyddogol y parc. Mae’r sgrinlun hwn yn rhoi cipolwg ar y reid liwgar. Ychwanegwch hi at eich rhestr ymweliad ac ymunwch â’r grŵp i weithredu reidiau, gan ddilyn y cyfarwyddiadau yn y gêm.",
+      "detail": "Darganfyddwch Scorch’s Flying School, un o atyniadau swyddogol y parc. Mae’r sgrinlun hwn yn rhoi cipolwg ar y reid liwgar. Ychwanegwch hi at eich rhestr ymweliad ac ymunwch â’r grŵp i weithredu reidiau sydd ar agor, gan ddilyn y cyfarwyddiadau yn y gêm.",
       "tags": [
         "Oakwood ar-lein",
         "Darganfod yn y gêm"
@@ -51,7 +51,7 @@
       "label": "Llithrennau dŵr",
       "tag": "Dewch am sblash",
       "description": "Dewch i ddarganfod llithrennau dŵr glas y parc am sblash o antur ar-lein.",
-      "detail": "Mae llithrennau glas Waterfall yn ymddangos yn oriel swyddogol y parc ar Roblox. Ychwanegwch hi at eich antur a darganfyddwch yr atyniad yn y profiad. Ymunwch â’r grŵp i weithredu reidiau a dilynwch y cyfarwyddiadau yn y gêm.",
+      "detail": "Mae llithrennau glas Waterfall yn ymddangos yn oriel swyddogol y parc ar Roblox. Ychwanegwch hi at eich antur a darganfyddwch yr atyniad yn y profiad. Ymunwch â’r grŵp i weithredu reidiau sydd ar agor a dilynwch y cyfarwyddiadau yn y gêm.",
       "tags": [
         "Llithrennau dŵr",
         "Antur i’r teulu"
@@ -62,7 +62,7 @@
       "label": "Atyniad sy’n troelli",
       "tag": "Cyffro o fath gwahanol",
       "description": "Darganfyddwch atyniad glas ac oren Dizzy Disk sy’n troelli ym mharc Roblox.",
-      "detail": "Edrychwch yn agosach ar Dizzy Disk yn y sgrinlun hwn o’r parc, gyda’i ddyluniad glas ac oren unigryw. Ewch i’r profiad i ddarganfod yr atyniad ac ymunwch â’r grŵp i weithredu reidiau.",
+      "detail": "Edrychwch yn agosach ar Dizzy Disk yn y sgrinlun hwn o’r parc, gyda’i ddyluniad glas ac oren unigryw. Ewch i’r profiad i ddarganfod yr atyniad ac ymunwch â’r grŵp i weithredu reidiau sydd ar agor.",
       "tags": [
         "Atyniad troelli",
         "Sgrinlun o’r parc"
@@ -72,7 +72,7 @@
       "name": "Megaphobia",
       "label": "Roller coaster pren",
       "tag": "Y chwedl o bren",
-      "description": "Mentrwch ar y roller coaster pren clasurol sydd wrth galon antur ar-lein Oakwood.",
+      "description": "Edrychwch ymlaen at antur ar roller coaster pren clasurol, sy’n dod yn fuan i Oakwood ar-lein.",
       "detail": "Teyrnged i roller coaster pren enwog Oakwood gan CCI. Mae Megaphobia yn dod ag ysbryd roller coaster pren clasurol i barc Roblox, gyda thrac troellog, lleoliad coediog a digonedd o antur.",
       "tags": [
         "Reid gyffrous",
@@ -85,7 +85,7 @@
       "label": "Atyniad y parc",
       "tag": "Mwy i’w ddarganfod",
       "description": "Daliwch ati â’r antur. Ychwanegwch Bounce at eich rhestr a dewch i’w ddarganfod yn y gêm.",
-      "detail": "Mae Bounce yn rhan o restr reidiau swyddogol y parc. Cadwch hi yn eich rhestr antur, yna darganfyddwch hi yn y profiad Roblox. Ymunwch â’r grŵp i weithredu reidiau a dilynwch y cyfarwyddiadau yn y gêm.",
+      "detail": "Mae Bounce yn rhan o restr reidiau swyddogol y parc. Cadwch hi yn eich rhestr antur, yna darganfyddwch hi yn y profiad Roblox. Ymunwch â’r grŵp i weithredu reidiau sydd ar agor a dilynwch y cyfarwyddiadau yn y gêm.",
       "tags": [
         "Oakwood ar-lein",
         "Darganfod yn y gêm"
@@ -143,7 +143,7 @@
       "title": "Croeso i’ch lle i ddianc ar-lein.",
       "paragraphs": [
         "Mae Oakwood Theme Park Online yn ailgread ar Roblox sydd wedi’i greu gan y gymuned fel teyrnged i’r parc thema yng Nghymru. Camwch i mewn i barc digidol, darganfyddwch ei naw atyniad swyddogol a dewch â’ch ffrindiau ar yr antur.",
-        "Dechreuwch wrth fynedfa’r parc, ymgyfarwyddwch â’ch amgylchoedd a darganfyddwch y roller coasters dan sylw: Megaphobia, Speed: No Limits a Treetops. Gallwch gadw reidiau ar y wefan hon i lunio eich rhestr eich hun ar gyfer yr ymweliad.",
+        "Dechreuwch wrth fynedfa’r parc a darganfyddwch Treetops. Gallwch hefyd gael cipolwg ar Megaphobia a Speed: No Limits, sy’n dod yn fuan. Gallwch gadw reidiau ar y wefan hon i lunio eich rhestr eich hun ar gyfer yr ymweliad.",
         "I fynd i mewn i’r gêm, gweld cyhoeddiadau’r parc a chael y newyddion diweddaraf gan y tîm, defnyddiwch dudalennau swyddogol y profiad a’r gymuned ar Roblox."
       ]
     },
@@ -153,7 +153,7 @@
       "paragraphs": [
         "Mae Megaphobia yn un o atyniadau swyddogol Oakwood Theme Park Online. Mae’r ailgread yn dathlu ysbryd roller coaster pren Oakwood gan CCI.",
         "Mae gan roller coasters pren gymeriad eu hunain: strwythurau pren, trac troellog ac ymdeimlad o antur. Mae’r sgrinlun o’r parc yn dangos strwythur pren a thrac troellog Megaphobia yn yr ailgread ar Roblox.",
-        "Yn barod i ddarganfod yr ailgread ei hun? Agorwch y profiad ar Roblox a dewch o hyd i Megaphobia yn y parc."
+        "Mae Megaphobia yn dod yn fuan. Ymunwch â’r gymuned Roblox i weld cyhoeddiadau’r parc."
       ]
     },
     "together": {
