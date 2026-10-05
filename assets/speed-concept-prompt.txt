@@ -1,0 +1,11 @@
+Generated with the built-in imagegen tool for this website.
+Conceptual theme park artwork, not an in-game screenshot.
+
+Use case: stylized-concept
+Asset type: 16:9 landscape ride card illustration for the Speed: No Limits attraction on a Roblox theme park community website, conceptual artwork rather than a screenshot.
+Primary request: polished sophisticated 3D videogame render of a spectacular purple steel Eurofighter-style roller coaster in a lush wooded theme park. A tall vertical lift tower and compact beyond-vertical first plunge dominate the middle and right of the image. A small dark navy and gold coaster train carrying joyful simple blocky Roblox-like avatars dives over the tight crest into the thrilling drop. The track is clearly purple tubular steel with dark navy lattice structural support columns, not wooden.
+Scene/backdrop: green forest canopy below and Welsh countryside hills in distance, pale soft blue sky, warm afternoon sunlight.
+Style/medium: cinematic high-quality stylized 3D virtual theme park concept art, readable clean shapes, beautiful realistic materials, bright adventurous mood.
+Composition/framing: wide 16:9, low three-quarter camera from the trees looking upward at the vertical lift and dramatic beyond-vertical drop; clearly readable vertical structure on right and sweeping purple track crossing the middle, train visible near the plunge; composed to read at a 768 by 432 thumbnail crop. Keep key coaster shapes away from image edges.
+Lighting/mood: warm afternoon light, deep forest shadows, golden rail highlights, joyful adrenaline.
+Constraints: no wooden roller coaster or timber structures. No text, no lettering, no logos, no watermarks, no UI, no signage. Conceptual image, no claim of actual gameplay screenshot. Blocky virtual avatars only, no realistic people.

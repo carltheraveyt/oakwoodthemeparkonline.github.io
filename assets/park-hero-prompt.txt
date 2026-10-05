@@ -1,0 +1,11 @@
+Generated with the built-in imagegen tool for this website.
+Conceptual theme park artwork, not an in-game screenshot.
+
+Use case: stylized-concept
+Asset type: cinematic landscape hero background for the Oakwood Theme Park Online Roblox community website; conceptual illustration, not a screenshot.
+Primary request: a beautiful, premium game-like 3D render of a spectacular wooden roller coaster sweeping through a lush wooded Welsh theme park. The timber track curves and dips diagonally across the right two-thirds of the composition, with a purple coaster train carrying cheerful blocky Roblox-like avatars near the upper right. Intricate warm wooden lattice supports, dark navy structural accents, rich evergreen trees, distant hills, a glowing apricot sunset sky.
+Style/medium: polished stylized 3D videogame concept illustration, high quality cinematic environment art, subtle realistic material textures but visibly a virtual theme park, joyful adventurous atmosphere.
+Composition/framing: wide 16:9 landscape. Dynamic low camera angle looking up at the dramatic coaster. Keep the left 35% uncluttered, dark navy foliage and soft low-contrast shadowed sky for readable white website overlay text. The detailed coaster and most light live on the right. Coaster train clearly visible and large enough to read, riders have simple square block avatars. Avoid an empty barren composition.
+Lighting/mood: magical warm golden-hour apricot sunlight, soft haze and light rays, rich forest shadows, appealing family adventure.
+Color palette: deep navy, warm timber, purple train, lush green foliage, apricot and gold sky.
+Constraints: generate only the landscape illustration. No text, logos, signage, watermark, UI, branded characters, no existing Oakwood logo. No realistic photographs or real people. Preserve ample quiet dark left space for text.
