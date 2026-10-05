@@ -57,7 +57,7 @@ node scripts/locales.mjs
 
 The build also regenerates `i18n.js`. Edit the JSON sources instead of the generated script.
 
-The official ride roster was supplied for this website. Use these exact displayed names: Treetops; Speed No Limits; Drenched; Scorches Flying school; Waterfall; Dizzy Disk; Megaphobia; Bounce; Vertigo. The catalogue contains nine attractions. The gallery contains four official Roblox listing images plus four additional user-supplied park screenshots. Speed No Limits uses the exact supplied real-world photograph as a labelled temporary reference. Other ride cards use park screenshots, labelled concept artwork or branded graphics.
+The official ride roster was supplied for this website. Use these exact displayed names: Treetops; Speed No Limits; Drenched; Scorch’s Flying School; Waterfall; Dizzy Disk; Megaphobia; Bounce; Vertigo. The catalogue contains nine attractions. The gallery contains four official Roblox listing images plus four additional user-supplied park screenshots. Speed No Limits uses the exact supplied real-world photograph as a labelled temporary reference. Other ride cards use park screenshots, labelled concept artwork or branded graphics.
 
 The park is open **24/7**, and anyone who joins its Roblox group can operate rides. Both language versions state these details and include the requested recreation/non-affiliation footer notice.
 
