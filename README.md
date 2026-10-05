@@ -82,3 +82,9 @@ The self-hosted Barlow Condensed and DM Sans fonts use the SIL Open Font License
 - `assets/park-hero.webp` and `assets/speed-concept.webp`: compressed copies used by the site; PNG originals are retained.
 
 Roblox content was verified on 5 October 2026 through the [group API](https://groups.roblox.com/v1/groups/17078700), [experience API](https://games.roblox.com/v1/games?universeIds=8365017423) and [official thumbnail API](https://thumbnails.roblox.com/v1/games/multiget/thumbnails?universeIds=8365017423&countPerUniverse=10&defaults=true&size=768x432&format=Png&isCircular=false). The website does not imply live opening times, ride operation, event dates or ticket prices.
+
+## Private published site
+
+https://oakwood-theme-park-online.carl232488.chatgpt.site
+
+If you host this site on another domain, update the canonical and Open Graph URL metadata in each HTML page to that domain.
