@@ -36,6 +36,8 @@ npm.cmd run dev
 
 Edit text and page structure in the HTML files. Edit ride, journal and other shared data in `app.js`. Check official group announcements before adding news or operational information.
 
+The official ride roster was supplied for this website. Use these exact displayed names: Treetops; Speed No Limits; Drenched; Scorches Flying school; Waterfall; Dizzy Disk; Megaphobia; Bounce; Vertigo. The catalogue contains nine attractions; the screenshot gallery contains four official images, covering the entrance and three rides. Additional cards use labelled concept artwork or branded ride graphics.
+
 Saved favourites and the visit checklist use the visitor's browser storage. There is no backend, and the website does not collect newsletter signups.
 
 The official Roblox destinations are:
