@@ -1,10 +1,12 @@
 import path from 'node:path';
 import { copyFile, lstat, mkdir, readdir } from 'node:fs/promises';
 import { fileURLToPath } from 'node:url';
+import {buildLocales} from './locales.mjs';
+import {buildTeamPages} from './team-pages.mjs';
 
 const root = fileURLToPath(new URL('../', import.meta.url));
 const destination = path.join(root, 'dist');
-const requiredFiles = ['index.html', 'rides.html', 'plan-your-visit.html', 'community.html', 'news.html', 'styles.css', 'app.js', 'assets/logo.png'];
+const requiredFiles = ['index.html', 'rides.html', 'plan-your-visit.html', 'community.html', 'news.html', 'styles.css', 'app.js', 'i18n.js', 'assets/logo.png'];
 
 async function assertRegularFile(filename) {
   const info = await lstat(path.join(root, filename));
@@ -23,11 +25,14 @@ async function listAssetFiles(directory, prefix = 'assets') {
 }
 
 try {
+  await buildLocales();
+  await buildTeamPages();
   for (const filename of requiredFiles) await assertRegularFile(filename);
   const assetDirectory = await lstat(path.join(root, 'assets'));
   if (!assetDirectory.isDirectory() || assetDirectory.isSymbolicLink()) throw new Error('assets must be a regular directory.');
   const htmlFiles = (await readdir(root)).filter(filename => filename.toLowerCase().endsWith('.html'));
-  const files = [...htmlFiles, 'styles.css', 'app.js', ...await listAssetFiles(path.join(root, 'assets'))];
+  const welshFiles=(await readdir(path.join(root,'cy'))).filter(filename=>filename.endsWith('.html')).map(filename=>path.join('cy',filename));
+  const files = [...htmlFiles, ...welshFiles, 'styles.css', 'app.js', 'i18n.js', ...await listAssetFiles(path.join(root, 'assets'))];
   for (const filename of files) await assertRegularFile(filename);
 
   // Only copy the site's explicit source files. Existing files are never recursively removed.

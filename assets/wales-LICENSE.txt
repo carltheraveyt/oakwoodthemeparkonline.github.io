@@ -1,0 +1,20 @@
+Flag of Wales (Y Ddraig Goch / Baner Cymru)
+
+File: wales.svg
+Downloaded unmodified from Wikimedia Commons on 5 October 2026.
+Source page: https://commons.wikimedia.org/wiki/File:Flag_of_Wales.svg
+Original SVG URL: https://upload.wikimedia.org/wikipedia/commons/d/dc/Flag_of_Wales.svg
+Vector graphics by Tobias Jakobs; original national flag author unknown.
+Original source: Open Clip Art Library.
+
+Licence: CC0 1.0 Universal Public Domain Dedication / public domain.
+https://creativecommons.org/publicdomain/zero/1.0/
+The Commons description also identifies the underlying flag design as a
+public-domain United Kingdom Government artistic work.
+
+This project has not altered the downloaded SVG. It is displayed as the
+Welsh language selection flag; its use does not imply official endorsement.
+
+Original dimensions: 800 x 480.
+Original file size: 16,201 bytes.
+Source SHA-1: c8eb8725ff8271995beff985be8f6d4c9ba26d78

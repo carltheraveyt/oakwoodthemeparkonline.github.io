@@ -1,6 +1,8 @@
 # Oakwood Theme Park Online
 
-A responsive community website for the Roblox group **Oakwood Theme Park Online**, made with plain HTML, CSS and JavaScript. The original supplied logo is preserved in `assets/logo.png`.
+A responsive bilingual community website for the Roblox group **Oakwood Theme Park Online**, made with plain HTML, CSS and JavaScript. English is the default, with complete Welsh versions of all six pages in `cy/`. The original supplied logo is preserved in `assets/logo.png`.
+
+Use the **Cymraeg** language switch to open the Welsh version of the current page. The **English** switch returns to its English version. Both preserve the current page and fragment anchor, including links to the gallery, FAQs or saved visit plan.
 
 ## Run locally
 
@@ -30,20 +32,45 @@ npm.cmd run dev
 - `plan-your-visit.html`: joining and visit guidance.
 - `community.html`: Roblox community information.
 - `news.html`: park journal with editorial ride spotlights and visit guides.
+- `meet-the-team.html`: every Management-and-above Roblox group member, with usernames, roles and avatar images.
+- `cy/`: Welsh versions of those same six HTML pages, with matching filenames.
 - `styles.css`: colours, typography, layout and responsive styling.
 - `app.js`: shared interactions and editable website data.
+- `assets/locale-cy-ui.json`: Welsh shared interface text, accessibility labels and status messages.
+- `assets/locale-cy-content.json`: Welsh dynamic ride and editorial content.
+- `i18n.js`: generated localisation script, loaded before `app.js` on both language versions.
 - `assets/`: the original logo and website artwork. Keep `assets/logo.png` unchanged.
 
-Edit text and page structure in the HTML files. Edit ride, journal and other shared data in `app.js`. Check official group announcements before adding news or operational information.
+Edit English page text and structure in the root HTML files and the matching Welsh content in `cy/`. Edit English ride, journal and other shared data in `app.js`; maintain the matching Welsh text in the two locale JSON files. Check official group announcements before adding news or operational information.
 
-The official ride roster was supplied for this website. Use these exact displayed names: Treetops; Speed No Limits; Drenched; Scorches Flying school; Waterfall; Dizzy Disk; Megaphobia; Bounce; Vertigo. The catalogue contains nine attractions; the screenshot gallery contains four official images, covering the entrance and three rides. Additional cards use labelled concept artwork or branded ride graphics.
+After changing a locale JSON file, regenerate `i18n.js` and reload the browser:
 
-Saved favourites and the visit checklist use the visitor's browser storage. There is no backend, and the website does not collect newsletter signups.
+```powershell
+node scripts/locales.mjs
+```
+
+The build also regenerates `i18n.js`. Edit the JSON sources instead of the generated script.
+
+The official ride roster was supplied for this website. Use these exact displayed names: Treetops; Speed No Limits; Drenched; Scorches Flying school; Waterfall; Dizzy Disk; Megaphobia; Bounce; Vertigo. The catalogue contains nine attractions. The gallery contains four official Roblox listing images plus four additional user-supplied park screenshots. Speed No Limits uses the exact supplied real-world photograph as a labelled temporary reference. Other ride cards use park screenshots, labelled concept artwork or branded graphics.
+
+The park is open **24/7**, and anyone who joins its Roblox group can operate rides. Both language versions state these details and include the requested recreation/non-affiliation footer notice.
+
+Saved favourites and the visit checklist use the visitor's browser storage and are shared between the English and Welsh versions on the same website. Switching languages keeps the same saved rides and checklist. There is no backend, and the website does not collect newsletter signups.
 
 The official Roblox destinations are:
 
 - Group: https://www.roblox.com/communities/17078700/Oakwood-Theme-Park-Online
 - Game: https://www.roblox.com/games/130094160358660/Oakwood-Theme-Park-Online
+
+## Refresh the team
+
+```powershell
+npm.cmd run refresh-team
+```
+
+This explicitly fetches Roblox’s official public role list, finds the Management rank and fetches every role at or above it through all pages. It deduplicates members with multiple roles, retains the highest role, downloads current full-avatar PNGs, and updates `assets/team.json` plus both team pages. No Roblox sign-in or key is needed. The current roster has 13 distinct members, checked on 5 October 2026. Each page shows its snapshot date; avatars and memberships update when this command is run, rather than automatically on each visitor request. Run the check and build, then publish the refreshed output.
+
+`scripts/team-pages.mjs` generates cards between the HTML `TEAM` markers. Edit the surrounding page copy freely. Complete role pagination and avatar sources are recorded in `assets/team.json`.
 
 ## Check and build
 
@@ -55,13 +82,13 @@ npm.cmd run preview
 
 The check validates required pages, local links, assets, HTML anchors and JavaScript syntax. It does not verify external services or replace a browser accessibility review.
 
-The build copies the HTML pages, `styles.css`, `app.js` and the complete `assets` folder into `dist/`. Source files are preserved. It never recursively deletes existing files, so remove obsolete output files yourself when retiring a page or asset. `npm.cmd run preview` serves `dist/` at **http://localhost:4173**.
+The build regenerates `i18n.js` and both team pages from saved data, then copies all 12 HTML pages (six English and six Welsh), `styles.css`, `app.js`, `i18n.js` and the complete `assets` folder into `dist/`, preserving the `cy/` directory. Source files are preserved. It never recursively deletes existing files, so remove obsolete output files yourself when retiring a page or asset. `npm.cmd run preview` serves `dist/` at **http://localhost:4173**.
 
 ## Publish
 
-Run the check and build, then upload the **contents** of `dist/` to any static website host. `index.html` should be at the host's website root, with the other HTML files and `assets/` beside it. On a host with build settings, use `npm run build` as the build command and `dist` as the publish directory. No server-side code, account keys or package installation are required.
+Run the check and build, then upload the **contents** of `dist/` to any static website host. English `index.html` should be at the host's website root, with the other English HTML files, shared scripts, `assets/` and `cy/` beside it. Keep the six Welsh pages inside `cy/`. On a host with build settings, use `npm run build` as the build command and `dist` as the publish directory. No server-side code, account keys or package installation are required.
 
-Keep the HTML filenames when uploading because the navigation uses those filenames. The project also works from a subfolder when its relative file structure is preserved.
+Keep the HTML filenames and the complete `cy/` structure when uploading because navigation and language switches use those paths. The project also works from a subfolder when its relative file structure is preserved.
 
 ## Content and artwork
 
@@ -75,18 +102,22 @@ Artwork sources:
 - `assets/game-2.png`: official Roblox game screenshot showing Treetops.
 - `assets/game-3.png`: official Roblox game screenshot showing Dizzy Disk.
 - `assets/game-4.png`: official Roblox game screenshot showing Waterfall.
+- `assets/drenched-drop.png`, `assets/drenched-boat.png`, `assets/scorches-flying-school.png`, `assets/dizzy-disk.png`: additional user-supplied Roblox park screenshots, preserved unchanged.
+- `assets/speed-placeholder.png`: the exact supplied real-world Speed No Limits photograph, used as a labelled temporary reference.
+- `assets/team/`: current original full Roblox avatar thumbnails; member and source details are in `assets/team.json`.
+- `assets/wales.svg`: the unmodified Welsh flag from Wikimedia Commons, provided under CC0/public domain. Its source, attribution and licence details are recorded in `assets/wales-LICENSE.txt`.
 
 The official screenshots come from the game's Roblox listing linked above. Preserve the distinction between the conceptual illustration and actual gameplay images when updating the site.
 
 The self-hosted Barlow Condensed and DM Sans fonts use the SIL Open Font License. Their license texts are included in `assets/barlow-OFL.txt` and `assets/dm-sans-OFL.txt`.
 
-- `assets/speed-concept.png`: generated steel coaster concept artwork. The prompt is saved in `assets/speed-concept-prompt.txt`.
-- `assets/park-hero.webp` and `assets/speed-concept.webp`: compressed copies used by the site; PNG originals are retained.
+- `assets/speed-concept.png` and `.webp`: earlier steel coaster concept artwork, retained in the project archive. The Speed card now uses the supplied placeholder photograph. The old prompt is saved in `assets/speed-concept-prompt.txt`.
+- `assets/park-hero.webp`: compressed hero artwork used by the site; its PNG original is retained.
 
-Roblox content was verified on 5 October 2026 through the [group API](https://groups.roblox.com/v1/groups/17078700), [experience API](https://games.roblox.com/v1/games?universeIds=8365017423) and [official thumbnail API](https://thumbnails.roblox.com/v1/games/multiget/thumbnails?universeIds=8365017423&countPerUniverse=10&defaults=true&size=768x432&format=Png&isCircular=false). The website does not imply live opening times, ride operation, event dates or ticket prices.
+Roblox content was verified on 5 October 2026 through the [group API](https://groups.roblox.com/v1/groups/17078700), [experience API](https://games.roblox.com/v1/games?universeIds=8365017423) and [official thumbnail API](https://thumbnails.roblox.com/v1/games/multiget/thumbnails?universeIds=8365017423&countPerUniverse=10&defaults=true&size=768x432&format=Png&isCircular=false). The 24/7 opening and group-member ride operation information was supplied by the user. Team membership and avatars come from official public Roblox APIs. The website does not claim live individual ride statuses, event dates or ticket prices.
 
 ## Private published site
 
 https://oakwood-theme-park-online.carl232488.chatgpt.site
 
-If you host this site on another domain, update the canonical and Open Graph URL metadata in each HTML page to that domain.
+If you host this site on another domain, update the canonical, Open Graph and language-alternate (`hreflang`) URLs in all 12 HTML pages to that domain, keeping the English and Welsh paths paired.

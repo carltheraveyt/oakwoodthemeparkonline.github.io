@@ -1,0 +1,218 @@
+{
+  "generatedAt": "2026-10-05T21:39:22.362Z",
+  "minimumRole": {
+    "id": 512078147,
+    "name": "💻| Management",
+    "rank": 250
+  },
+  "sources": {
+    "groupURL": "https://www.roblox.com/communities/17078700/Oakwood-Theme-Park-Online",
+    "rolesURL": "https://groups.roblox.com/v1/groups/17078700/roles",
+    "roleMembers": [
+      {
+        "id": 95120618,
+        "name": "👑| Director",
+        "rank": 255,
+        "expectedCount": 1,
+        "fetchedCount": 1,
+        "pages": [
+          "https://groups.roblox.com/v1/groups/17078700/roles/95120618/users?limit=100&sortOrder=Asc"
+        ],
+        "paginationComplete": true,
+        "userIds": [
+          390279725
+        ]
+      },
+      {
+        "id": 860218105,
+        "name": "⚒️| Head Developer",
+        "rank": 255,
+        "expectedCount": 2,
+        "fetchedCount": 2,
+        "pages": [
+          "https://groups.roblox.com/v1/groups/17078700/roles/860218105/users?limit=100&sortOrder=Asc"
+        ],
+        "paginationComplete": true,
+        "userIds": [
+          2398088526,
+          3005843645
+        ]
+      },
+      {
+        "id": 878673011,
+        "name": "👑| Co-Director",
+        "rank": 254,
+        "expectedCount": 1,
+        "fetchedCount": 1,
+        "pages": [
+          "https://groups.roblox.com/v1/groups/17078700/roles/878673011/users?limit=100&sortOrder=Asc"
+        ],
+        "paginationComplete": true,
+        "userIds": [
+          4658312655
+        ]
+      },
+      {
+        "id": 159122062,
+        "name": "🔨| Developers",
+        "rank": 252,
+        "expectedCount": 8,
+        "fetchedCount": 8,
+        "pages": [
+          "https://groups.roblox.com/v1/groups/17078700/roles/159122062/users?limit=100&sortOrder=Asc"
+        ],
+        "paginationComplete": true,
+        "userIds": [
+          189811391,
+          2479860627,
+          2398088526,
+          1463688031,
+          3005843645,
+          1574695682,
+          2677899776,
+          4658312655
+        ]
+      },
+      {
+        "id": 512078147,
+        "name": "💻| Management",
+        "rank": 250,
+        "expectedCount": 4,
+        "fetchedCount": 4,
+        "pages": [
+          "https://groups.roblox.com/v1/groups/17078700/roles/512078147/users?limit=100&sortOrder=Asc"
+        ],
+        "paginationComplete": true,
+        "userIds": [
+          118494118,
+          130459376,
+          5082663479,
+          542439268
+        ]
+      }
+    ],
+    "avatarURL": "https://thumbnails.roblox.com/v1/users/avatar?userIds=3005843645%2C390279725%2C2398088526%2C4658312655%2C1574695682%2C189811391%2C2479860627%2C2677899776%2C1463688031%2C5082663479%2C542439268%2C130459376%2C118494118&size=420x420&format=Png&isCircular=false",
+    "avatarType": "Full avatar PNG, 420×420, original official Roblox CDN image",
+    "roleMembershipCount": 16,
+    "distinctMemberCount": 13
+  },
+  "members": [
+    {
+      "id": 3005843645,
+      "username": "ilikenofriendsbackup",
+      "displayName": "Mike",
+      "role": "⚒️| Head Developer",
+      "rank": 255,
+      "avatarURL": "https://tr.rbxcdn.com/30DAY-Avatar-0A0EF2C9644708F4FFE8C149F4205CF0-Png/420/420/Avatar/Png/noFilter",
+      "avatarSrc": "assets/team/3005843645.png"
+    },
+    {
+      "id": 390279725,
+      "username": "JensonGold",
+      "displayName": "JensonGold",
+      "role": "👑| Director",
+      "rank": 255,
+      "avatarURL": "https://tr.rbxcdn.com/30DAY-Avatar-FFE96E85BCA36D57A20CB26D16FA33BC-Png/420/420/Avatar/Png/noFilter",
+      "avatarSrc": "assets/team/390279725.png"
+    },
+    {
+      "id": 2398088526,
+      "username": "PleasureBeach_Connor",
+      "displayName": "Connor",
+      "role": "⚒️| Head Developer",
+      "rank": 255,
+      "avatarURL": "https://tr.rbxcdn.com/30DAY-Avatar-D405C8A3A50E3126CD45AD074FD0E49E-Png/420/420/Avatar/Png/noFilter",
+      "avatarSrc": "assets/team/2398088526.png"
+    },
+    {
+      "id": 4658312655,
+      "username": "millerbossanova",
+      "displayName": "miller",
+      "role": "👑| Co-Director",
+      "rank": 254,
+      "avatarURL": "https://tr.rbxcdn.com/30DAY-Avatar-8F204BD9E5FE3F5F483CEDF2175F0F1A-Png/420/420/Avatar/Png/noFilter",
+      "avatarSrc": "assets/team/4658312655.png"
+    },
+    {
+      "id": 1574695682,
+      "username": "heyitswill243",
+      "displayName": "Will",
+      "role": "🔨| Developers",
+      "rank": 252,
+      "avatarURL": "https://tr.rbxcdn.com/30DAY-Avatar-55A7DD7F20C2B23CB2C99BD2CAD27765-Png/420/420/Avatar/Png/noFilter",
+      "avatarSrc": "assets/team/1574695682.png"
+    },
+    {
+      "id": 189811391,
+      "username": "lucasWard2",
+      "displayName": "Chip",
+      "role": "🔨| Developers",
+      "rank": 252,
+      "avatarURL": "https://tr.rbxcdn.com/30DAY-Avatar-BACCF8D0DC6A74A7E97CBC6B18D119B6-Png/420/420/Avatar/Png/noFilter",
+      "avatarSrc": "assets/team/189811391.png"
+    },
+    {
+      "id": 2479860627,
+      "username": "royalscoto227",
+      "displayName": "Spycakes",
+      "role": "🔨| Developers",
+      "rank": 252,
+      "avatarURL": "https://tr.rbxcdn.com/30DAY-Avatar-25E4FB787260F3B8C2F1B39C26174A3C-Png/420/420/Avatar/Png/noFilter",
+      "avatarSrc": "assets/team/2479860627.png"
+    },
+    {
+      "id": 2677899776,
+      "username": "Vondanke",
+      "displayName": "Vandanke",
+      "role": "🔨| Developers",
+      "rank": 252,
+      "avatarURL": "https://tr.rbxcdn.com/30DAY-Avatar-24ABECB5D2EF454CAC8CD8E2900B8DD7-Png/420/420/Avatar/Png/noFilter",
+      "avatarSrc": "assets/team/2677899776.png"
+    },
+    {
+      "id": 1463688031,
+      "username": "Zorromaximus_Family",
+      "displayName": "Kris",
+      "role": "🔨| Developers",
+      "rank": 252,
+      "avatarURL": "https://tr.rbxcdn.com/30DAY-Avatar-C7F2D749E7C905868F1A3EE1E1952599-Png/420/420/Avatar/Png/noFilter",
+      "avatarSrc": "assets/team/1463688031.png"
+    },
+    {
+      "id": 5082663479,
+      "username": "bobbyvaug21",
+      "displayName": "bobbyvaug21",
+      "role": "💻| Management",
+      "rank": 250,
+      "avatarURL": "https://tr.rbxcdn.com/30DAY-Avatar-FB614EB3A17354EA7E29B49FC9404615-Png/420/420/Avatar/Png/noFilter",
+      "avatarSrc": "assets/team/5082663479.png"
+    },
+    {
+      "id": 542439268,
+      "username": "Ieuscott1",
+      "displayName": "Ieuscott1",
+      "role": "💻| Management",
+      "rank": 250,
+      "avatarURL": "https://tr.rbxcdn.com/30DAY-Avatar-55F5D1EE86C50C16F70EC80851052044-Png/420/420/Avatar/Png/noFilter",
+      "avatarSrc": "assets/team/542439268.png"
+    },
+    {
+      "id": 130459376,
+      "username": "officialcarltherave",
+      "displayName": "Carltherave",
+      "role": "💻| Management",
+      "rank": 250,
+      "avatarURL": "https://tr.rbxcdn.com/30DAY-Avatar-9ABBAB47338496F5F7CBFCC2D95F9D88-Png/420/420/Avatar/Png/noFilter",
+      "avatarSrc": "assets/team/130459376.png"
+    },
+    {
+      "id": 118494118,
+      "username": "Ow3nsK27",
+      "displayName": "Ow3nsK27",
+      "role": "💻| Management",
+      "rank": 250,
+      "avatarURL": "https://tr.rbxcdn.com/30DAY-Avatar-6B861560E9CE784D92F576BF41AE0D52-Png/420/420/Avatar/Png/noFilter",
+      "avatarSrc": "assets/team/118494118.png"
+    }
+  ]
+}

@@ -4,7 +4,7 @@ import { spawnSync } from 'node:child_process';
 import { fileURLToPath } from 'node:url';
 
 const root = fileURLToPath(new URL('../', import.meta.url));
-const requiredFiles = ['index.html', 'rides.html', 'plan-your-visit.html', 'community.html', 'news.html', 'styles.css', 'app.js', 'assets/logo.png'];
+const requiredFiles = ['index.html', 'rides.html', 'plan-your-visit.html', 'community.html', 'news.html', 'meet-the-team.html', 'styles.css', 'app.js', 'i18n.js', 'assets/logo.png', 'assets/wales.svg', 'assets/team.json', ...['index.html','rides.html','plan-your-visit.html','community.html','news.html','meet-the-team.html'].map(name=>path.join('cy',name))];
 const failures = [];
 let checkedReferences = 0;
 
@@ -21,6 +21,7 @@ for (const filename of requiredFiles) {
 }
 
 const htmlFiles = (await readdir(root)).filter(filename => filename.toLowerCase().endsWith('.html'));
+try{htmlFiles.push(...(await readdir(path.join(root,'cy'))).filter(name=>name.endsWith('.html')).map(name=>path.join('cy',name)));}catch{failures.push('Missing Welsh page directory: cy');}
 const htmlContents = new Map();
 for (const filename of htmlFiles) htmlContents.set(filename, await readFile(path.join(root, filename), 'utf8'));
 
@@ -87,7 +88,7 @@ if (await exists(path.join(root, 'app.js'))) {
   for (const match of js.matchAll(/["'`]((?:\.?\.?\/)?assets\/[^"'`\s]+)["'`]/g)) await checkReference(match[1], 'app.js');
 }
 
-for (const filename of ['app.js', ...['serve.mjs', 'build.mjs', 'check.mjs'].map(name => path.join('scripts', name))]) {
+for (const filename of ['app.js','i18n.js', ...['serve.mjs', 'build.mjs', 'check.mjs','locales.mjs','team-pages.mjs','refresh-team.mjs'].map(name => path.join('scripts', name))]) {
   if (!await exists(path.join(root, filename))) continue;
   const result = spawnSync(process.execPath, ['--check', path.join(root, filename)], { encoding: 'utf8' });
   if (result.status !== 0) failures.push(`${filename}: JavaScript syntax check failed.\n${result.stderr || result.error?.message || ''}`);
