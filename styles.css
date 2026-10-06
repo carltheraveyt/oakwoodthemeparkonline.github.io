@@ -32,3 +32,4 @@ dialog{width:min(780px,calc(100% - 30px));max-height:90vh;border:0;border-radius
 
 .coming-soon-status{display:inline-block;padding:6px 10px;background:var(--yellow);color:var(--navy);font:700 .75rem/1.3 var(--body);border-radius:3px;letter-spacing:.02em}.ride-tag.coming-soon-status{font-size:.73rem}.dialog-body>.coming-soon-status,.journal-copy>.coming-soon-status{margin-bottom:12px}.archive-slide-copy .coming-soon-status{margin-bottom:12px;text-shadow:none}.ride-status-notice{font-weight:700;color:var(--purple)}
 .site-header .brand{overflow:visible}.site-header .brand img{transform:translateY(.05px)}
+.dialog-image[src$="/vertigo.png"]{height:auto}

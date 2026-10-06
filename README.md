@@ -57,7 +57,7 @@ node scripts/locales.mjs
 
 The build also regenerates `i18n.js`. Edit the JSON sources instead of the generated script.
 
-The official ride roster was supplied for this website. Use these exact displayed names: Treetops; Speed: No Limits; Drenched; Scorch’s Flying School; Waterfall; Dizzy Disk; Megaphobia; Bounce; Vertigo. The catalogue contains nine attractions. Speed: No Limits, Drenched and Megaphobia are marked Coming Soon (Ar ddod yn fuan in Welsh), as supplied by the user. Their statuses appear in ride cards, details, saved plans and relevant homepage/journal previews. The park remains open 24/7. The gallery contains four official Roblox listing images plus four additional user-supplied park screenshots. Speed: No Limits uses the user-supplied Roblox screenshot. Other ride cards use park screenshots or branded graphics. Megaphobia uses the user-supplied Roblox screenshot.
+The official ride roster was supplied for this website. Use these exact displayed names: Treetops; Speed: No Limits; Drenched; Scorch’s Flying School; Waterfall; Dizzy Disk; Megaphobia; Bounce; Vertigo. The catalogue contains nine attractions. Speed: No Limits, Drenched and Megaphobia are marked Coming Soon (Ar ddod yn fuan in Welsh), as supplied by the user. Their statuses appear in ride cards, details, saved plans and relevant homepage/journal previews. The park remains open 24/7. The gallery contains four official Roblox listing images plus four additional user-supplied park screenshots. Speed: No Limits uses the user-supplied Roblox screenshot. All nine ride cards now use park screenshots. Megaphobia uses the user-supplied Roblox screenshot.
 
 The park is open **24/7**, and anyone who joins its Roblox group can operate available rides. Both language versions state these details and include the requested recreation/non-affiliation footer notice.
 
@@ -109,6 +109,7 @@ Artwork sources:
 - `assets/game-3.png`: official Roblox game screenshot showing Dizzy Disk.
 - `assets/game-4.png`: official Roblox game screenshot showing Waterfall.
 - `assets/drenched-drop.png`, `assets/drenched-boat.png`, `assets/scorches-flying-school.png`, `assets/dizzy-disk.png`: additional user-supplied Roblox park screenshots, preserved unchanged.
+- `assets/vertigo.png`: the exact user-supplied Roblox Vertigo screenshot, preserved unchanged and used on its ride card and ride details in both languages.
 - `assets/bounce.png`: the exact user-supplied Roblox Bounce screenshot, preserved unchanged and used on its ride card and ride details in both languages.
 - `assets/megaphobia.png`: the exact user-supplied Roblox wooden coaster screenshot, preserved unchanged and used on the Megaphobia ride card, ride details and journal story.
 - `assets/speed-no-limits.png`: the exact user-supplied Roblox Speed: No Limits screenshot, preserved unchanged and used on its ride card, ride details, homepage carousel and thrill-rides tile in both languages.
